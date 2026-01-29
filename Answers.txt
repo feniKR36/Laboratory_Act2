@@ -1,0 +1,25 @@
+1. Explain the overall design of your program and justify why you chose this particular class structure and set of user-defined methods.
+    My program is Bank Account Management System that allows user to:
+
+    • Create an account
+    • Deposit
+    • Withdraw
+    • Check balance
+    and the program is designed using OOP to simulate a real banking system. 
+
+    Class used: BankAccount - used to model the bank account as an object
+    User-defined att: owner - name of the account holder
+                      balance - current money in the account
+    User-defined methods: deposit(amount) - adds money to the account and makes sure the deposit is not negative
+                          withdraw(amount) - subtracts money from balance and prevents withdrawing more than the available balance
+                          get_balance() - displays current balance
+    
+    I picked this class structure because it keeps the program organized, groups attributes and methods together, and makes it easy to expand later if needed.
+
+2. Describe how user input is handled in your program and discuss the role of exception handling (try–except) in preventing incorrect or unexpected behavior.
+    •user input is taken using input() for menu choices and money amounts.
+    •try-except is used to prevent crashes from invalid inputs and actions, making the program run safely.
+
+3. Identify one limitation of your current implementation and explain how it could be improved using additional OOP concepts or better error handling.
+    •it can only support one account at a time. It could be improved by adding another class to manage multiple BankAccount objects and support features like transfer.
+    
